@@ -1,0 +1,60 @@
+.header-container{
+    border: 3px solid yellowgreen;
+    display: flex;
+    justify-content: space-between;
+}
+.logo{
+    height:100px;
+    width:100px;
+}
+ ul{
+    display: flex;
+}
+ul > li {
+    font-size: 23px;
+    list-style-type: none;
+    margin : 10px;
+}
+.body-container{
+    margin : 10px;
+}
+.res-logo{
+    height:260px;
+}
+.card {
+    margin : 8px;
+    width: 220px;                 /* 🔥 prevents full width */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+
+}
+.card:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transform: translateY(-10px); 
+    cursor: pointer;
+}
+.res-container{
+    display: flex;
+    flex-wrap: wrap;
+}
+.filter-btn{
+    margin :10px;  
+}
+.shimmer-card{
+     margin : 8px;
+    width: 220px;                 /* 🔥 prevents full width */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color:black;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+
+}
+.userclass{
+    border : 2px solid orange;
+    padding : 10px;
+    margin :5px;
+}
